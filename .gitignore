@@ -1,3 +1,25 @@
 
-# Local virtual environment
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
 dataset/venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Model files (optional)
+*.joblib
+*.pkl
+
+# macOS
+.DS_Store
