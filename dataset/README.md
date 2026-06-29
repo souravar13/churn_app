@@ -135,5 +135,6 @@ python3 dataset/visualize_predictions.py
 ## Notes
 
 - The project can still run even if the CSV file is empty or missing.
+- The local Python virtual environment is stored in `dataset/venv` and is excluded from version control.
 - If you want to use your own real dataset, replace the current CSV with one that includes a churn label column.
 - The project is a beginner-friendly introduction to classification and churn prediction.
